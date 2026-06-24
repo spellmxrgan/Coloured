@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Coloured Folks – Minecraft</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- START OVERLAY -->
+    <div id="startOverlay">
+        <h1>🎮 <span>Coloured Folks</span></h1>
+        <p>✦ block builder ✦</p>
+        <div class="controls-info desktop-only">
+            <span><kbd>W A S D</kbd> move</span>
+            <span><kbd>Space</kbd> jump</span>
+            <span><kbd>Shift</kbd> sprint</span>
+            <span><kbd>1–9</kbd> hotbar</span>
+            <span><kbd>Left Click</kbd> break</span>
+            <span><kbd>Right Click</kbd> place</span>
+        </div>
+        <div class="controls-info mobile-only" style="display:none;">
+            <span>🕹️ Joystick move</span>
+            <span>👆 Drag to look</span>
+            <span>⛏️ Break / 🧱 Place</span>
+        </div>
+        <div class="click-msg" id="startMsg">🖱 click to play</div>
+        <div class="sub">Coloured Folks · v1.0</div>
+    </div>
+
+    <!-- CROSSHAIR & HIGHLIGHT -->
+    <div id="crosshair"><div class="dot"></div></div>
+    <div id="blockHighlight"></div>
+
+    <!-- HUD -->
+    <div id="hud">
+        <div><strong>⛏</strong> <span id="blockTypeDisplay">Grass</span></div>
+        <div style="font-size:11px; opacity:0.5; margin-top:2px;">
+            Blocks: <span class="block-count" id="blockCount">0</span>
+        </div>
+    </div>
+
+    <!-- HOTBAR -->
+    <div id="hotbar"></div>
+
+    <!-- MOBILE CONTROLS -->
+    <div id="mobileControls" style="display:none;">
+        <!-- Joystick -->
+        <div id="joystick-container">
+            <div id="joystick-base">
+                <div id="joystick-knob"></div>
+            </div>
+        </div>
+        <!-- Action Buttons -->
+        <div id="action-buttons">
+            <button id="break-btn" class="action-btn">⛏</button>
+            <button id="place-btn" class="action-btn">🧱</button>
+        </div>
+    </div>
+
+    <!-- THREE.JS -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.163.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.163.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
